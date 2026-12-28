@@ -1,0 +1,50 @@
+Pune|Maharashtra|City|Oct-Feb|18.52|73.857|Shaniwar Wada,Sinhagad|Misal pav, bakarwadi|Pune Jn|2000
+Mumbai|Maharashtra|City|Nov-Feb|18.922|72.835|Gateway of India,Marine Drive|Vada pav, pav bhaji|Mumbai CSMT|3500
+Mahabaleshwar|Maharashtra|Nature|Oct-Jun|17.924|73.659|Venna Lake,Arthur Seat|Strawberries with cream|Wathar|2500
+Lonavala|Maharashtra|Nature|Jun-Feb|18.748|73.407|Bhushi Dam,Karla Caves|Chikki and fudge|Lonavala|2200
+Alibaug|Maharashtra|Beach|Oct-Mar|18.641|72.872|Kolaba Fort,Nagaon Beach|Konkani seafood|Pen|2200
+Ajanta|Maharashtra|Historical|Nov-Mar|20.552|75.703|Painted Buddhist caves,View point|Ancient murals|Jalgaon|1800
+Goa|Goa|Beach|Nov-Feb|15.491|73.828|Baga Beach,Bom Jesus Basilica|Fish curry, bebinca|Madgaon|3000
+Jaipur|Rajasthan|Historical|Oct-Mar|26.912|75.787|Amber Fort,Hawa Mahal|Dal baati, block prints|Jaipur Jn|2500
+Udaipur|Rajasthan|Historical|Oct-Mar|24.585|73.713|City Palace,Lake Pichola|Lake sunsets|Udaipur City|2500
+Jodhpur|Rajasthan|Historical|Oct-Mar|26.239|73.024|Mehrangarh,Jaswant Thada|Mirchi vada|Jodhpur Jn|2200
+Jaisalmer|Rajasthan|Adventure|Nov-Feb|26.916|70.908|Sonar Fort,Sam dunes|Desert camping|Jaisalmer|2500
+Mount Abu|Rajasthan|Mountain|Oct-Mar|24.593|72.716|Dilwara Temples,Nakki Lake|Marble carving|Abu Road|2200
+Ranthambore|Rajasthan|Nature|Oct-Apr|26.017|76.503|Tiger safari,Ranthambore Fort|Wild tigers|Sawai Madhopur|4000
+Manali|Himachal Pradesh|Adventure|Mar-Jun|32.243|77.189|Solang Valley,Hadimba Temple|Paragliding, trout|Chandigarh|2500
+Shimla|Himachal Pradesh|Mountain|Mar-Jun|31.105|77.173|The Ridge,Jakhoo Temple|Toy train|Shimla|2500
+Dharamshala|Himachal Pradesh|Mountain|Mar-Jun|32.219|76.323|McLeod Ganj,Triund|Tibetan food|Pathankot|2200
+Spiti|Himachal Pradesh|Adventure|Jun-Sep|32.246|78.035|Key Monastery,Chandratal|High desert stargazing|Chandigarh|2500
+Kashmir|Jammu and Kashmir|Mountain|Apr-Oct|34.084|74.797|Dal Lake,Gulmarg|Shikara, wazwan|Srinagar|3500
+Ladakh|Ladakh|Adventure|May-Sep|34.153|77.577|Pangong Tso,Thiksey|Bike trips, thukpa|Jammu Tawi|3500
+Delhi|Delhi|City|Oct-Mar|28.613|77.229|India Gate,Red Fort|Chandni Chowk food|New Delhi|3000
+Amritsar|Punjab|Spiritual|Oct-Mar|31.620|74.876|Golden Temple,Wagah Border|Kulcha, lassi|Amritsar Jn|2000
+Agra|Uttar Pradesh|Historical|Oct-Mar|27.175|78.042|Taj Mahal,Agra Fort|Petha|Agra Cantt|2200
+Varanasi|Uttar Pradesh|Spiritual|Oct-Mar|25.318|82.974|Ghats,Kashi Vishwanath|Ganga aarti, paan|Varanasi Jn|1800
+Rishikesh|Uttarakhand|Adventure|Sep-Apr|30.087|78.268|Laxman Jhula,Triveni Ghat|River rafting|Rishikesh|2000
+Nainital|Uttarakhand|Mountain|Mar-Jun|29.380|79.464|Naini Lake,Snow View|Lake boating|Kathgodam|2500
+Mussoorie|Uttarakhand|Mountain|Apr-Jun|30.459|78.066|Mall Road,Kempty Falls|Hill views|Dehradun|2500
+Kolkata|West Bengal|City|Oct-Mar|22.573|88.364|Victoria Memorial,Howrah Bridge|Rosogolla, kathi roll|Howrah|2500
+Darjeeling|West Bengal|Mountain|Mar-May|27.041|88.266|Tiger Hill,Batasia Loop|Tea gardens|New Jalpaiguri|2200
+Gangtok|Sikkim|Mountain|Mar-Jun|27.339|88.607|MG Marg,Tsomgo Lake|Momos|New Jalpaiguri|2500
+Shillong|Meghalaya|Nature|Oct-May|25.579|91.893|Umiam Lake,Elephant Falls|Music cafes|Guwahati|2500
+Kaziranga|Assam|Nature|Nov-Apr|26.577|93.171|Jeep safari,Orchid park|One-horned rhino|Furkating|3000
+Puri|Odisha|Spiritual|Oct-Feb|19.805|85.818|Jagannath Temple,Puri Beach|Mahaprasad|Puri|1800
+Konark|Odisha|Historical|Oct-Feb|19.888|86.095|Sun Temple,Chandrabhaga Beach|Stone chariot wheels|Puri|1800
+Khajuraho|Madhya Pradesh|Historical|Oct-Mar|24.832|79.920|Western Temples,Raneh Falls|Temple sculpture|Khajuraho|2000
+Ahmedabad|Gujarat|City|Nov-Feb|23.023|72.571|Sabarmati Ashram,Adalaj Stepwell|Dhokla, fafda|Ahmedabad Jn|2200
+Kutch|Gujarat|Nature|Nov-Feb|23.242|69.667|White Rann,Kalo Dungar|Rann Utsav|Bhuj|3000
+Hyderabad|Telangana|City|Oct-Feb|17.385|78.487|Charminar,Golconda|Biryani|Secunderabad|2500
+Tirupati|Andhra Pradesh|Spiritual|Sep-Feb|13.629|79.419|Tirumala Temple,Talakona|Tirupati laddu|Tirupati|1800
+Hampi|Karnataka|Historical|Oct-Feb|15.335|76.460|Virupaksha,Vittala Temple|Boulder landscape|Hosapete|1800
+Mysuru|Karnataka|Historical|Oct-Feb|12.296|76.639|Mysore Palace,Chamundi Hill|Mysore pak|Mysuru Jn|2200
+Coorg|Karnataka|Nature|Oct-Mar|12.420|75.740|Abbey Falls,Raja's Seat|Coffee estates|Mysuru Jn|2800
+Gokarna|Karnataka|Beach|Oct-Mar|14.550|74.319|Om Beach,Mahabaleshwar Temple|Beach treks|Gokarna Road|1800
+Ooty|Tamil Nadu|Mountain|Apr-Jun|11.410|76.695|Botanical Garden,Ooty Lake|Homemade chocolate|Udagamandalam|2500
+Madurai|Tamil Nadu|Spiritual|Oct-Mar|9.925|78.120|Meenakshi Temple,Thirumalai Palace|Jigarthanda|Madurai Jn|1800
+Rameswaram|Tamil Nadu|Spiritual|Oct-Apr|9.288|79.313|Ramanathaswamy Temple,Dhanushkodi|Pamban sea bridge|Rameswaram|1800
+Kanyakumari|Tamil Nadu|Beach|Oct-Mar|8.088|77.538|Vivekananda Rock,Sunset Point|Sunrise over three seas|Kanyakumari|1800
+Pondicherry|Puducherry|Beach|Oct-Mar|11.934|79.830|French Quarter,Auroville|French cafes|Puducherry|2500
+Munnar|Kerala|Mountain|Sep-May|10.089|77.060|Tea Museum,Eravikulam|Tea and spices|Aluva|2500
+Kerala|Kerala|Nature|Sep-Mar|9.931|76.267|Fort Kochi,Alleppey backwaters|Houseboats, appam|Ernakulam Jn|3000
+Andaman|Andaman and Nicobar|Beach|Oct-May|11.623|92.727|Cellular Jail,Radhanagar Beach|Scuba diving|No rail link|4000
