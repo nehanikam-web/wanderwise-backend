@@ -6,6 +6,7 @@ const rateLimit = require('express-rate-limit');
 const mongoSanitize = require('express-mongo-sanitize');
 const env = require('./config/env');
 const sanitize = require('./middleware/sanitize');
+const connectDB = require('./config/db');
 const { notFound, errorHandler } = require('./middleware/error');
 
 const app = express();
@@ -20,6 +21,16 @@ app.use('/api', rateLimit({ windowMs: 15 * 60e3, limit: 1500, standardHeaders: t
 
 app.locals.cascade = require('./services/cascade');
 app.get('/api/health', (_req, res) => res.json({ status: 'ok' }));
+
+app.use('/api', async (_req, _res, next) => {
+  try {
+    await connectDB();
+    next();
+  } catch (err) {
+    console.error(`DB connect failed: ${err.message}`);
+    next(err);
+  }
+});
 app.use('/api', require('./routes'));
 app.use(notFound);
 app.use(errorHandler);
